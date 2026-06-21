@@ -1,0 +1,363 @@
+text,category
+"If a company accidentally spent $100k in a month on tokens, then that's their problem. If they accidentally spent $500m, that would be Anthropic's problem.",hot_take
+"Yeah, Axios is literal fake news.",hot_take
+"I would think Anthropic sales would reach out to set up an enterprise agreement, because the last thing they would want is a random company running up a huge bill they could never collect.",analysis
+"Which is why Anthropic wouldn't let any singular entity spend this much without some sort of agreement and prior due diligence. Rate limit tiers are there for a reason.",analysis
+"We have an enterprise contract with Anthropic along with a relationship that goes beyond just enterprise customer. We pay for tokens in advance. It would be absolutely impossible for this to happen to us, let alone a random company with or without an enterprise contract.",analysis
+"Duh? Like anyone who believed this needs to do some soul searching on how gullible they are.",hot_take
+"But there is a world of difference between that and a scaleable, maintainable system that handles load. Something that's deployable and fit for production vs a cool demo running on your laptop. The systems and architectural knowledge that human experts have are what differentiates vibe coders from professional developers.",analysis
+"my weekly didn't get reset, just went down from 88% to 56%",analysis
+"It isn't coming back. Prepare for a slightly closer Opus 5.",hot_take
+"Opus 4.8 is hallucinating way too often.",hot_take
+"yea, take a look at other recent posts. claude is going off the rails with tool calls or something lately. it's in full on tinfoil hat mode.",hot_take
+"Happened to me too! It killed my entire 5h window running many agents while trying to guess names of non-existent files and work on them. Opus 4.8 xhigh. I just went back to 4.7 afterwards.",analysis
+"5h session is ridiculous. 1M context window doesn't magically problem solve the issue of recall.",hot_take
+"It's really pathetic, I'm watching gpt 5.5 work at the same stuff as claude and doing a much better job and faster without wasting tokens, Claude is really really atrocious right now",hot_take
+"Opus is too expensive",hot_take
+"I'm out, Anthropic lost the plot",hot_take
+"Not a dev but watching this from the outside is wild. Feels like the model is having its own crisis of confidence.",hot_take
+"4.8 is the best",hot_take
+"4.6 still better than seven and eight",hot_take
+"The White House issued an export control directive. That’s not regulation, that’s a very biased hand tipping the scales, a hand that doesn’t understand technology or reality very well for that matter.",hot_take
+"And only Anthropic. It's against their T&Cs to use their models to build frontier LLMs. They've banned several companies for trying to do it.",analysis
+"Half a session just used up 34% weekly usage, I am on Claude Max 20X, I am 100% certain I checked the usage this morning under 70% weekly usage, this session just stole 34% *weekly* usage, hard rate limit block in the middle of a session, anyone else?",analysis
+"Same here! I was on 46% and jump to 86%",analysis
+"there are two types of people - didnt hit the limits: wth why they always do it without announcements. i hate them! This is irresponsible. hit the limits: That’s insanely generous, wow. Great company!!",hot_take
+"As the owner of a company, I will never allow any administration to regulate my business unless I am committing a crime.",hot_take
+"My weekly limit dropped from about 85% to 49%..",analysis
+"Anthropic be pulling ChatGPT reset move but as an apology. OpenAI be doing it as a celebration.",hot_take
+"GLM 5.2 is amazing, definitely the best opensource model, feels like opus 4.6 with high or medium thinking levels of quality",hot_take
+"HTML is a good landing surface for humans because it can communicate space, color, scale. MD is better than txt for human ingestion, but only because it adds hierarchy. AI on the other hand can ingest all pretty well, apparently with a preference for truly structured data. So you spend more tokens to make the artifact more accessible",analysis
+you will not regret it.,hot_take
+One thing I've noticed about using claude at work is that it frees you up to do more exploratory research and development work which opens up new possibilities you wouldn't have had time to pursue before.,analysis
+"I don't think anyone is one shotting businesses yet, you still have to go through the blood, sweat and tears for now.",hot_take
+"Built an internal RAG backed proposal generator using 10 years of my plumbing and HVAC proposals. The tool helps junior salespeople and interns produce strong first drafts, while I still review all outgoing quotes for accuracy. Since implementing it, my corrections have dropped by more than 90%..",analysis
+"Built internal tools for our business. Replaced our outside ad team with an internal tool. Saved around $80,000 a year. Replaced our ordering software - $6,000 a year. Replaced dozens of admin tasks between $8,000-$15,000 annually.",analysis
+"If building an app or website makes money, then those days long gone.",hot_take
+All press is good press. All eyes on Anthropic at the mo.,hot_take
+Everyone going to lose their jobs and be homeless or on UBI,hot_take
+I think your prompt is too long. It's filling up the context window too much before Claude is even getting started.,hot_take
+you are being served haiku at a price of opus,hot_take
+"I reckon that the things you're describing are temporary workarounds for model limitations.
+
+Once models get better at remembering state in their chat thread then you won't need the shared blackboard.
+
+Once they get better at obeying instructions and being more honest about the work they're doing, you won't need the traditional-code gates.
+
+I know that Opus4.8 wasn't good enough at either. I haven't been able to try Fable. However, GPT5.4 and GPT5.5 are both already good enough that you don't need the workarounds. They don't have the same creative flair as Claude, nor the same abilities at UI design. But they are strong at the loop stuff you talk about.
+",analysis
+"Do things in small increments. Clean context between tasks.
+
+If you want to make something huge, create plan and save it instead of immediate execution. Then do it step by step with clean context while referring to the plan.",analysis
+"Ah yes the ""dangerous"" marketing lol. They bluffed and the government fell for it",hot_take
+"I’m sorry to be blunt, but I think the belief that this administration is doing any of this for AI safety reasons is incredibly naive. This has nothing to do with Anthropic saying their models are too powerful and everything to do with the corrupt, authoritarian aims and M.O. of this administration.",hot_take
+"When GPT-4 first came out, I felt like there’s nothing it cannot do but as soon as the later models got rolled out, instantly becomes much dumber, like GPT 3.5 level. These corporations cannot be trusted as we can’t ever know if they tuned the model behind scene",hot_take
+Claude has been phenomenally stupid today. It’s been overcomplicating straightforward tasks even when I start specifically prompting it through steps.,hot_take
+Opus is a senior dev and sonnet is a junior dev who still has ambitions of making the big time…,hot_take
+"How long is the file? Have you looked at /usage to see all the other things loaded when you pass a prompt?
+
+Asking bc after adding up my always-on 100+ skill libraries, personal Claude.md, memory files, rules files, and each folder layer’s Claude.md on the way to the folder I actually mounted, I spent 100k tokens just to start a session",analysis
+Why would you boycott Anthropic. It's Trump that is causing this.,hot_take
+It's Anthropic's fault,hot_take
+This has nothing to do with foreign policy and anyone who thinks it does hasn’t been paying attention,hot_take
+Not great for international sales or workers.,hot_take
+"Anthropic would not be where it is today without the contributions, data, talent, and money of people around the world.",analysis
+"CC is simply magical, warts and all.",hot_take
+"most posts like this are because the project is probably not set up for long term agentic coding. not saying it's 100% true... but i have a series of question that will help you improve the output if you answer them honestly and work toward ""yes"" for all of them
+
+...
+
+do you have documented architecture that Claude can read when it needs to?
+
+do you have documented coding standards that Claude reads when appropriate?
+
+do you plan first, verify the plans, do work breakdown to create reasonably sized tickets to work?
+
+do you regularly review and update your documentation to make sure it's not stale?
+
+do you regularly examine your code and system architecture, keeping it built from small pieces like Lego bricks?
+
+do you review the output after every build task, examine problems for common causes and adjust your planning and implementation processes to account for those?
+
+do you turn your common prompts into skills?
+
+do you craft custom agent definitions for specific, targeted purposes?
+
+do you ... do software engineering?
+
+...
+
+I've been using Claude nonstop for 8+ months, and it's getting better every day because i regularly improve my processes to account for and prevent the must common mistakes
+
+if you need help with these things, take a look at something like obra superpowers, gstack, or my own plug-in system Han - any of these suites of tools and skills will greatly improve your output, with minimal effort",analysis
+This is all a ploy to stop China from model distillation ,hot_take
+"If they pull this, they're giving the game to OpenAI and Google, and even moreso Chinese models will be used even more.",hot_take
+"The reason LLMs are so good at generating code in the languages we have is because they’ve been trained on so much human written code in those languages. Try using an LLM to write code in a language you’ve written yourself, where no training data exists. I have, and it sucks - and that’s not even for a full actual programming language, just a simple IDL we use.
+
+Until we have AGI a human will always need to be in the loop and the human is there to find the bugs the machine can’t, to enforce design decisions, set the technical requirements… all things that you need to actually read code to do.",analysis
+"Huh? GLM-5.2 is not as good as Opus.
+
+But your point is valid. Within a year, there will be open source models more powerful than Fable 5. These export controls are not only pointless, they are actively harmful to American companies.",hot_take
+it's harder to use fable than to vote in US,hot_take
+monopoly on violence > better business bureau,hot_take
+"The US executive can regulate foreign exports. It is their legal right for a long time. This is not a new power at all. Not complying with export controls is super dangerous, even criminal. The US government does and has in the past pursued companies who didn't comply or didn't comply adequately.
+
+The letter is basically stating the government position that Fable/Mythos is not in compliance with export control regulations. If they ignore it, it is very potent evidence in court that they are in violation of a very serious law.
+
+Anthropic just pulled the model because they don't want to deal with export control compliance issues, but many companies with export controls still sell their products, just more carefully. Example of a very regulated product like this are weapons.",analysis
+"what I see is a petty, vindictive, petulant administration, one who has shown absolutely no hesitation to use every lever of the state against their “enemies,” simply continuing their prior attacks on an organization that dared to defy them. (And it’s worth noting that Anthropic’s defiance was to not let the government use their models for mass surveillance and autonomous warfare.)",hot_take
+"Sure. But your customers also have to have these controls in place or they risk their own ITAR violations. The level of restriction needed would be quite intense. You’d have to be able to prove, at all times, that all inputs to the model were not from a foreign national, and outputs form it are not viewed by a foreign national. The outputs also cannot be exported off US soil, so you can’t interact with the model, say, from a laptop internationally.
+
+It’s just really not a practical thing to do for Anthropic’s business model, nor the majority of their customer’s.
+
+I worked for an employer that for a period of time that used an IMU which was ITAR controlled as it was accurate enough to guide ballistic missiles. The physical hardware had to be kept behind lock and key at all times with strict lockout/tagout procedures. The data from the IMU could not be viewed by any foreign national working for the company, which made it quite difficult for them to work with logs from the system (and in high tech, a lot of the top talent are foreign nationals, from countries on the extra strict “no no” list of countries). The level of compliance controls involved was intense.
+
+Needless to say, getting rid of the need for that IMU was a massive organizational priority. Like, priority one. Having it allowed getting from 0-1 quickly, but it would have been impossible to get from 1-100 with it.
+
+No non defense contractor wants to use an ITAR controlled AI model, no matter how powerful it is.",analysis
+"The problem isn’t just the controls at Anthropic’s level. The problem is that every customer also must have these controls, or risk their own ITAR compliance violations.",hot_take
+"Maybe you don’t realize this, but the US Departments of Commerce and State regulate the export of *ALL* goods and services. They have lengthy specifications (EAR and ITAR) describing all the categories of things that require approval to export, with the rest falling into the category EAR99, “no license required.” There’s not a category of things not controlled - everything is considered controlled. There’s just a category for whether it needs a license/approval for transfer.
+
+If the US Government says an item requires license / approval for export then continuing to deliver that item would be breaking export laws and Anthropic would be face real consequences. That’s why they immediately complied.",analysis
+Mine just went from 98% -> 66%,analysis
+"As an American Solution/Software/Enterprise Architect I've been told for the last 15 years not to write code and that I should be designing and documenting and shipping coding offshore to low cost resources. So yes I'm enjoying doing the same process, but getting near instant results with code quality that is many many times better, and having AI that understands me much better than the humans I worked with previously.",analysis
+I never experienced dumb Claude before today. Today - forgetting everything in md files and in memories. Making stuff up about build times.,analysis
+Folks here love solving solved problems,hot_take
+"The kids are so excited that they can, they never stop ask themselves if they should",hot_take
+this is not simpler,hot_take
+Without any doubt. Perfect fit in Trump's playbook.,hot_take
+"
+It's even worse when claude has already performed the same task successfully (and effortlessly) multiple times in the past, but takes 10+ tries of token burning until it decides it is ready to listen to you.",hot_take
+"Anthropic is going to make a new model, then reset weekly 5 hours before my weekly reset.",hot_take
+I'm convinced nobody here has any real sense of AI quality and just makes snap judgments based on the task they happen to be attempting that day.,hot_take
+identifying bugs is a really frustrating problem that needs some real solving,hot_take
+Anthropic needs to get it together,hot_take
+Coding isn't going to be a job. AI can do our job better. So you need to lean in to ENGINEERING. How you can utilize AI to create a pipeline of code that you are orchestrating. Period.,hot_take
+Half this sub is young inexperienced people one-shotting everything and calling themselves engineers.,hot_take
+"One thread has multiple witnesses talking about opus doing some crazy stupid stuff at grade of gpt 3.5, and others saying it's suddenly fable-grade",hot_take
+Codex is a joke,hot_take
+Opus is really good and I think people just got spoiled.,hot_take
+"""this isn't something that's new. Also, for any real software, it definitely isn't the case that average joe bloggs will be able to build it. It still requires an incredible amount of time to build out a piece of software properly. sure, little tools and basic games they'll be building, but not fully fledged software.""",hot_take
+"It's not one shotting something like Salesforce, Figma, etc. Average joes will not be building this stuff out. far too much planning and research involved before they even prompt an agent to start building. It will allow engineers to do stuff like that though, with enough time.",hot_take
+"I've used GLM quite a bit for code. It has the same ""confidently wrong"" or ""overcomplicating features"" failure modes with direct code implementation that models like Gemini and GPT have. More often than not I needed extra review and fix steps after its implementation sprints because it made massive methods to handle simple switched helper functions instead of just adding an argument or two to help route without a massive-ass switch tree.",analysis
+"So many people here are forgetting that Fable IF it ever comes back out in the public it will not be the same model, it will be even weaker.
+
+When 4.7 came out the first week I could one shot the same stuff.... after time it degraded and fast.
+
+IF Fable comes back it will be API only and still be degraded with a hefty price tag.",analysis
+China will win this AI race for two reasons: 1) cost of tokens and 2) government intervention and maybe more distant 3) open source Chinese and other models.,analysis
+Tests and benchmarks are meaningless compared to use experience. ,hot_take
+"While code / task quality is similar, it is reasoning and sticking to plan much better than Opus 4.x makes a huge difference.
+
+It is also easier to communicate and work with. Its communication style is different.
+
+All these combined gives a different user experience which makes the work easier. ",analysis
+"It was a step ahead of Opus. Coding ability as time goes on will be relatively even, in fact it's honestly getting to the point where all frontier models will get the job done.
+
+The magic in Fable was the reasoning, it's understanding of nuance and it's ability to take a prompt and meaningfully plan out work, as well as accommodate for edge-cases effectively.",analysis
+"I've had it reviewing some recent financial modelling I did, and then also migrating sites from Digital Ocean to Cloudways, DNS switching and SSL setup... Nothing too crazy. I'm on Max x20.
+
+Note: I've stepped from Opus 4.6, 4.7, 4.8 and now Fable, and by this point I've got my systems and my commands all nicely setup, knowledge base, all the tools and keys it needs... So I haven't really have any issues with 4.7 or 4.8 in terms of it going wrong or failing. So I can pretty subjectively look at how it is behaving.
+
+So far... It's definitely better - it's quicker to get moving, quicker generally to step through work. It's also MUCH quieter, it doesn't start by announcing a novel of things it will do, it's just getting on with it. It doesn't announce every action it's about to do, or has done, like a Victorian theatre actor. It's much less verbose, and has a quiet confidence.
+
+It's summaries and next step suggestions are succinct and sensible, and it's make some great unprompted next steps suggestions and inferences throughout.",analysis
+It fixed a ton of my bugs. However I had it on extra and using dynamic workflows. It consumed 87% of my 5 hour limit and 20% of my weekly limit in a single prompt and it took an hour. However this was a full end to end verification test of my entire system and project spanning 2 custom programs and custom erp modules. It found 20 errors and then used the final 13% of my 5 hour limit to fix everything,analysis
+"For science-related work the ultracode workflow + highest reasoning is very impressive, it one shots things that would have taken me a few days to figure out. Like literature review within the context of codebase etc. basically wherever the max reasoning ultracode Opus 4.8 threw in the towel, Fable managed to squeeze out more results and find new approaches.",analysis
+"Not noticeably better than Opus with adversarial reviews using subagents and codex. Very, very slow.",hot_take
+"I was having an authentication problem in a fire base project with hundreds of thousands of lines of code where project IDs were not being propagated correctly from a fire store trigger. It not only found the problem by using the admin SDK and looking through database values. It then fix the trigger that was causing the issue and then created a script to correct the database.
+
+I had been trying to use opus for 20 minutes on the same problem and got nowhere. Fable solved my problem in just over 3 minutes, the majority of which was creating it context/reading files.
+
+I used 3% of my Max 5X.",analysis
+It's good but it's slow. ,hot_take
+It seems much better than before although also appears to essentially light money on fire especially if you are on API units,analysis
+"From just 1 long session, I can say that I really enjoyed Fable. In particular it communicated very clearly and concisely, and organized in a way that was low effort to consume, even on abstract complex topics. Opus 4.8 was pretty clear too but wordy. My absorption of information is my bottleneck, so this felt smooth and easy.
+
+The work I tried it with wasn’t too hard though, it already had a detailed plan so I haven’t witnessed its investigation skills or design.
+
+For tokens, I moved pretty slowly since I’m working on some fragile code that is depended on. It did use a lot of quota for fewer round trips, but it really did seem like it required fewer round trips because I rarely had to correct it or ask questions.",analysis
+"I have not had it fail a task yet. I have not even needed to provide one input to it beyond the initial prompt.
+
+It produced a headless version of my app silently in the background so that it could run tests against. Validated the tests with a/b testing, and a series of custom python scripts to programmatically verify the outputs. And at the end basically said ""Here's the feature, here's the proof it works, here's a folder of documentation and tests"" and it all worked first shot with absolutely no issues.",analysis
+"If there's ever been a period where companies will start laying off weak engineers in favor of strong engineers + a CC subscription, it's going to start today.",hot_take
+"Fable is far more persistent and thorough if you have a large scope to accomplish. Basically if you want it to go through a huge set of specifications or requirements and implement a LARGE software project (many thousands of lines) in a one-shot, it has the mentality of an agent coordinator built-in, and it automatically figures out how to divide and conquer the work.
+
+The actual accuracy of implementation (the ability for its code to be correct and working) is also significantly improved. But the best way I can describe its most noticeable change is it is thorough as all get-out. It's the difference between asking an intern to implement something, and a senior engineer.
+
+The intern will only be thorough and consider all factors (performance, security, good architecture, etc.) if you tell them each and every thing at the beginning and make them go through and TEST everything they have done to ensure it meets all your specifications.
+
+The senior engineer knows what a good solution needs to look like.
+
+Moving from Opus to Fable, your job function - and the specificity required for largely correct solutions from the model - elevates from a senior engineer directing an intern, to a program manager directing a senior engineer.",analysis
+"
+Lol obviously it wasn't. It's politics",hot_take
+Subagent driven development was because agents would hit their context limit. With Opus 4.8 especially its good through 600k tokens in my experience. So the single agent workflow is starting to beat out splitting it into subagents.,analysis
+"this is the thing nobody says out loud. subagents arent free. each one is a fresh context that has to re-read everything just to get oriented. for a plain sequential task thats pure overhead, ur paying tokens for 6 agents to each relearn what one agent already knew
+
+they earn it when the work is genuinely parallel or needs isolation. independent searches, stuff u want walled off from the main thread. firing them at a linear task is exactly where the 5h limit evaporates",hot_take
+"This hopefully will be good for Anthropic in the long run. It continues to establish their rebellious brand, not unlike Apple back in the day with their famous 1984 commercial.",hot_take
+"Time to find another investor, in the mid-term.
+
+This guy's company will be left behind in a few years, when their competitors are 2-3x times more productive by using those evil technologies.
+
+Nothing new, fortunately. Any disruptive technology filters out all those who aren't able to adapt, and keep seeing new things as problems. Remember Kodak?",hot_take
+people historically associate value with time spent creating it. so now that AI lets you create value 10x faster than before people cant fathom that it is equally valuable,hot_take
+"I mean accessibility was always the real thing separating everyone. Time spent on creation is still a thing, but its more so about the quality of that time you spend.
+
+You can be a dunce with a frontier AI for a day, you wont get shit done.
+But if I give a programmer infinite access to claude fable for one day, they're probably gonna have the best fucking day of their life.
+
+Just like modding systems it really comes down to accessibility.
+I think the upcoming wave will probably break down that barrier (just to build it back up again). If there was ever a 'great reset' this is about to be it. The whole of humanity is about to saturate and scramble so hard, it'll be a wonder if any of us is sane in 15 years.
+
+Even then there will always be things that are inaccessible to the layman. Still right now product development with AI is largely inaccessible to people who aren't into tech.",hot_take
+"Lack of awareness of the current frontier capabilities mostly, in terms of models and application of them.
+
+If you can demonstrate use cases that they would never think possible, that usually helps move the needle a bit.",hot_take
+"As a software dev, I can't go back to a company that doesn't use AI agents. I wouldn't stay there.
+
+Yes, it's untrustworthy. That's why you use it with constraints, review and test its output.
+
+Not using AI while your competitors do is insane these days.",hot_take
+"It's crazy to me that people have such job insecurity that the employer can decide on the spot you're losing your livelihood for using a single tool they dislike. This is why unions were invented.
+
+
+",hot_take
+"As someone else mentioned, reasons can range from IP to trade secrets. I would also add to that, that depending on the sector you're in, and especially the kind of research you do, it might be completely valid.
+
+I'm all for AI in general, but I would not trust a single token out of Claude for say researching cancer treatments, developing medicine and so on. It CAN actually be dangerous if not fact checked which might even cost more time in the end than doing the research properly. That's why in sectors like Health and medicine they have very specific models, custom made for the job. They don't use chat gpt to perform robotic surgeries, nor Claude for that folding proteins thingy that happened a year or so ago.
+
+Or he can simply be a ludite, or someone who got burned by Anthropic's rise in the industry or a million other stupid reasons like what people suggest. All I'm saying is that it depends on the situation, the subject at hand, the research needed. Might be absolutely valid concerns or just generalized bullshitery.",hot_take
+"thats not quite my experience. I had 5 complex plans made by Opus, gave them to GPT 5.5 and GLM 5.2 for review/feedback, gave that feedback to Opus and told it to rate it. all 5 went to GLM 5.2 (very surprising). Hands on with it, its like Opus 4.6-7 level. it might not be as good or reliable as Opus 4.8 but it can absolutely be a replacement, especially due to its costs. wont be long before you see people host the 4bit NVFP4 quant of it for $1/m",analysis
+"Fable's context retention across long sessions is measurably better. I ran a 200k token session yesterday and it maintained the architectural decisions from the first 50k without any drift.",analysis
+Fable is just Opus with better marketing.,hot_take
+"Rate limiting strategy matters more than model choice at scale. We batch our inference calls and use caching aggressively â dropped costs 40% without touching model selection.",analysis
+"The token burn rate difference between Opus and Fable is real but depends heavily on task type. For complex reasoning I actually get better cost efficiency with Fable because it solves in fewer turns.",analysis
+The usage limits are designed to push you to enterprise. Always were.,hot_take
+"Switched our RAG pipeline from Opus to Sonnet for retrieval and kept Opus only for generation. Latency dropped by 60% and quality held within 5% on our evals.",analysis
+Anyone still debating which model is best hasn't built anything that actually ships.,hot_take
+"The multi-agent overhead people complain about is real. Each subagent spinning up fresh context burns 10-15k tokens just on orientation before doing any useful work.",analysis
+"Prompt caching with the API is underutilized. Most teams I talk to aren't using it at all. On long system prompts it cuts costs by 80%+ on repeated calls.",analysis
+Token pricing will be free in 3 years. The value is in the API wrapper.,hot_take
+"Enterprise tier rate limits are substantially more generous than consumer but the pricing jump is hard to justify for smaller teams. The gap in limits is bigger than most people realize.",analysis
+The people complaining about Claude degradation are just prompting badly.,hot_take
+"Benchmarks consistently underpredict Fable's advantage on tasks requiring multi-document synthesis. The gap shows up in practice much more than the numbers suggest.",analysis
+"We built an eval harness running 500 tasks per model release. Fable scored 23% better on our internal tasks than 4.8 which tracks with the public benchmarks but feels larger in use.",analysis
+Sonnet does 90% of what Opus does at 20% of the price. Do the math.,hot_take
+"Context window size matters less than context utilization. Models that hallucinate at 50k tokens are worse than smaller windows with tight retrieval.",analysis
+Anthropic deliberately throttles consumer tier to protect enterprise margins.,hot_take
+"The instruction-following regression in 4.8 around March was real. Our internal evals showed a 12% drop in structured output compliance around that period.",analysis
+"For legal document review Fable's citation accuracy is noticeably better. Tested on 40 contracts with known issues â Fable caught 38 and Opus 4.8 caught 31.",analysis
+Every model release cycle is the same panic followed by the same acceptance.,hot_take
+"Tool call reliability varies significantly by complexity. Simple tools Opus handles fine. Parallel tool calls with dependencies â Fable is substantially more reliable.",analysis
+You don't need Fable unless your tasks actually require Fable. Most don't.,hot_take
+"The weekly limit math works out to roughly 50M tokens for Max 20x. If you're burning through that in 3-4 sessions you're not batching efficiently.",analysis
+"We ran Fable and GPT-5.5 head to head on 200 customer support tickets. Fable won on nuance and GPT won on speed. For our use case nuance matters more.",analysis
+The vibe coders will ship faster and the traditional devs will maintain it. Both survive.,hot_take
+"Haiku for classification, Sonnet for generation, Opus for review â this tiered approach cut our monthly API bill by 65% with minimal quality loss.",analysis
+AI didn't kill OOP. It just replaced inheritance with 17 utility files and a prayer.,hot_take
+"The system prompt is where most teams leave performance on the table. Poorly structured system prompts tank instruction following more than model choice.",analysis
+"Fable uses more tokens per task but often completes tasks that would require 3-4 Opus turns in one shot. Net cost can actually be lower on complex work.",analysis
+Five hours of Fable used right beats 40 hours of Opus used wrong.,hot_take
+"Our security team reviewed Anthropic's enterprise data handling docs. The contractual protections are solid but the audit rights provisions are weaker than AWS or Azure.",analysis
+The benchmark wars are meaningless. Ship something.,hot_take
+"The model degradation people observe mid-session is real and correlates with context length. We see it in our logs â output quality drops measurably past 400k tokens.",analysis
+"Vision capabilities in Fable are meaningfully better for diagrams and architectural drawings. Tested on 50 whiteboard photos â accuracy improved 30% over 4.8.",analysis
+Claude without CC subscription is like buying a Ferrari and only driving it in parking lots.,hot_take
+"Anthropic's batch API gives you 50% cost reduction with 24-hour turnaround. For any offline processing pipeline this is the obvious choice and most teams aren't using it.",analysis
+Switched to GPT posts always come back in 3 weeks.,hot_take
+"The refusal rate on security-adjacent tasks is calibrated too conservatively for professional use. Had to restructure 15% of our pentest report prompts to get useful output.",analysis
+"We migrated from OpenAI to Anthropic six months ago. The switching cost was 3 weeks of prompt engineering. Net quality gain on our tasks was significant enough to justify it.",analysis
+Between the cost, data retention, slow speed, guardrails, and me having 15 years of experience… it’s a non starter.,hot_take
+"Context caching hit rates in our production system average 73%. The economics of the API are completely different when you factor in cache hits vs cold starts.",analysis
+"Use graphify. It parses my codebase faster.",analysis
+Anthropic's safety team is the only thing keeping me from fully automating my job.,hot_take
+"Running cost analysis across 90 days: Fable costs us 2.1x Opus per session but reduces sessions needed by 1.8x. Net cost is roughly equivalent and quality is higher.",analysis
+Nobody asks if the code works. Everyone asks which model wrote it.,hot_take
+"The weekly reset timing is based on your account creation time not calendar week. Anthropic support confirmed this when I filed a ticket.",analysis
+"Tested Fable on our ML research summarization pipeline. It correctly identified methodological flaws in papers that Opus accepted at face value. Significant difference for our work.",analysis
+Fable will be deprecated 6 months after it goes GA. That's the pattern.,hot_take
+"Tool use with large schemas degrades faster than most people realize. Keep tool schemas under 2k tokens or you'll see instruction following drop noticeably.",analysis
+Your context window is not the bottleneck. Your prompt is.,hot_take
+"Our A/B test on customer-facing AI: users rated Fable responses 4.2/5 vs Opus 4.8 at 3.8/5 on helpfulness. The gap was largest on open-ended questions.",analysis
+The model isn't hallucinating. You're not reading the output carefully enough.,hot_take
+"The export control situation affects enterprise customers differently than individual users. B2B contracts need explicit ITAR compliance clauses now that didn't exist a year ago.",analysis
+Enterprise AI is just shadow IT with a budget.,hot_take
+"Sonnet 4.6 hits a performance sweet spot for most production workloads. The gap to Opus on common tasks is smaller than pricing would suggest.",analysis
+Wait until you see what the next model does. Then have this conversation again.,hot_take
+"We built a small internal benchmark of 300 tasks drawn from our actual product use cases. Fable scores 15% higher than Opus 4.8 but costs 2x. The math works for us.",analysis
+"Haiku for triage, Sonnet for extraction, Fable for synthesis â this tiered pipeline reduced both cost and latency while improving quality on our document processing workload.",analysis
+"Switched from weekly to per-session usage tracking internally. What matters is cost per completed task and Fable wins on that metric.",analysis
+"I use it for mathematical research, been able to one-shot more often than Opus 4.8 max even at high",analysis
+"I can explain, Fable 5 can one shot large batches of code. It also found bugs in my existing code that I had poured over for tens of hours. Put simply, It takes me a day to write a library in opus, another day to refine what it looks like, then another day to get it to a point where I feel comfortable using it, and am happy with the functionality. With Fable... it was a one and done. It did it right, one shot, 40 minutes. This may seem dramatic, but Fable 5 was kind of like having a wish, where you spoke into existence what you wanted, and it just worked.",analysis
+"The cost-per-task gap is what really stands out to me here. A 73% premium for a 0.9-point improvement in overall score is not trivial when you're running hundreds of tasks, and that math gets worse the more you scale. I understand why people feel the subjective difference when they switch models, especially on complex multi-file projects where small gains in instruction-following compound across a whole workflow. But the benchmark is measuring something real, even if it doesn't capture the full story of what using Fable felt like in practice.
+
+The refusals on security tasks are interesting too. That's not a weakness necessarily, though it does mean you might hit friction on certain kinds of work. The real question for anyone considering the upgrade is whether your actual workload sits in those 917 scenarios and whether the skill you're using is the kind that benefits from better instruction-following versus raw task completion. If you're mostly doing straightforward coding tasks without heavy security reviews, Opus probably gets you most of the way there for less money.",analysis
+"It's an improvement, but it's not 2x better (the usage difference). It's better able to synthesize complex concepts across multiple documents, and better at not losing context. The writing output is still Claude-like, with the same stylistic quirks. Load-bearing, too many em-dash parentheticals, etc.
+
+I think there's probably a genuine sweet spot using medium effort for it, a superior output to Opus at any setting but without massive token burn.",analysis
+"It had a lot less hallucinations and gets to where you want to go in fewer steps, but it still does get some things wrong especially with front-end",analysis
+"Compared to Opus (4.6 mainly), Fable was able to produce a stronger legal brief as an appeal from a superior court judgment. Greater ability to reason, cut out fluff and get to the strongest arguments. Opus was not weak by any means, but Fable’s arguments are more well sourced and brutally direct and accurate.",analysis
+"I have been using it only to plan and review, and so far it’s been noticeably better than Opus in the same role but nothing earth shattering. I have a development pipeline that performs several code reviews before commits, and it often finds and cleans up small bugs. Fable has been finding bug after the commit, and without crushing my usage. I am on Max 5x and have been using Fable to plan the dev session, hand the plan off to Sonnet or Opus to write all the code and commit, then back to the same Fable session to review the commit.
+
+As others have said, it’s been much more concise in the thinking stages and insightful in the summary. At first i thought it was slower because it wasn’t walls of text immediately after the prompt, but instead it’s just working behind the scenes and getting to the final output faster. It does a much better job understanding the nuances of the existing project and aligning with them rather than suggesting tangents.",analysis
+"I threw it as some very complicated features for a MUD game I’m building. It one shot them, absolutely crushed it and filled in some blind spots that I would have missed.
+
+That said, these 2 features ate 70% of my 20x weekly limit.",analysis
+"I can see the difference in harder problems that involve maths, stats, ML, fixing bugs.
+Opus 4.8 was hitting the correctness wall much faster. Fable does a better job at math rigor and introduces concepts that I need to search for them to see how applicable they are.
+The code and tests are more refined, smaller and they do pass math and stats robustness.
+",analysis
+"I got fable to review some deep research from opus and find a better approach (golf club tracking using cv from a face on camera) and its night and day.
+
+Opus kind of gave up saying it wasn’t possible where fable has a 5 phase plan for implementation. The maths involved are off the charts complicated. Not sure how i will maintain it tbh.
+
+It also reviewed my opus/sonnet built codebase (60k lines c++) and found 12 genuine and serious bugs. Then fixed them.",analysis
+"opus is smart , fable is oversmart (on some tasks)",hot_take
+"I had a PR up with work that Claude Opus 7 helped with and it was functioning properly. Pointed Fable at it to do a small refactor and now it is completely broken. I've given it several reasons for exactly why the feature is broken now and currently on my third attempt to get it to fix it, so far without any luck.",analysis
+Fable is insanely strong but due to the usage limit burn it's not really usable.,hot_take
+"Fable is definitely doing better for me. I have a pretty heafty cognitive load that's spanning logical reasoning for multiple mathematical fields simultaneously (category theory, abstract algebra, formal concept analysis, etc), medieval philosophy, latin/greek/arabic translation, software engineering, and spatial reasoning, and opus would choke on the last ten percent and I had to be the one keeping it all in my head. Fable is definitely catching that last 10% and then some. Opus is an adequate assistant for me, Fable is easily a partner and then some.",analysis
+"It’s excellent at reasoning, wouldn't be surprised if we hit another layoff epidemic soon.",hot_take
+"I had Fable pick up with codebase port that I abandoned mid-May that previous models couldn’t handle; a complex custom WordPress + ACF theme port.
+
+It wrote its own migration scripts without being asked to, it created some for me without being asked to, ran its own quality checks, and doesn’t spend a bunch of time dicking around.
+
+We’re currently having an actual debate about whether certain data structure declarations should be handled as a plugin or bundled into the theme.
+
+NGL it’s as impressive as it is scary.",analysis
+"My impression is mixed, but partially that may be how I'm using it.
+
+I have been having it review some of the dev-facing documents used to help design an app, and it's very similar to Opus 4.7 in that it's very opinionated and very wrong. I guess the main thing is it doesn't seem to read documentation or think very hard about why things are the way they are, it's like a fresh college graduate who thinks they know better than the experienced engineers. I wonder if I can fix this some with the Claude.md or prompting, but the default behavior scared me (I would never let this build features or something on its own.)
+
+I did have it add some UI elements, and it is much better than Opus 4.8 at that. I was honestly impressed how it made things that just work.
+
+Bottom line, it's marginally better, but not enough to make a difference in the workflow. Between feeling like I can't let it work without substantial hand-holding/supervision (i.e. it's the same as any other LLM, it requires human in the loop and all design decisions need to be done by a human) and the cost, I just don't see a use case for me past the June 23 preview period.
+
+I will say, it does seem much more efficient with tokens than Opus so it may not be double the cost. If third party benchmarks show it's sufficiently efficient to offset some of the higher cost that might shift my impression to be more positive.",analysis
+"
+I've been using 3 max 20 accounts to test it since release and I am VERY impressed.
+
+I do largely creative-based work with it, and it's a step change over 4.7/4.8, and feels like 4.5/4.6 on steroids. It listens to instructions, is able to perform subjective evaluations very well, and is also lacking a lot of the ai tells that plagued Opus models.",analysis
+"I have found it to be better so far. I have a pretty large c# app that was mostly written by me (several years old) until recently when I started using Claude to do some development. Over the last several months, I’ve gotten into the habit of asking Claude to do a full thorough review of the whole codebase looking for issues. Bloat code, performance bottlenecks, security flaws, etc. I’d done it a few times with Opus 4.8 and got to a point it wasn’t finding much. I ran that same query with Fable yesterday and it suddenly found like 50 things to fix, 90% of which were valid. 10 were critical or high rated, including a pretty bad auth bypass bug. Yes, I blew through a ton more tokens than usual, but it was definitely better at that.",analysis
+"I asked it to create an app that involved an API, building a SQL server database, and building a settings page to gather and store the secret and DB credentials. This is the first system that was able to do that without 20 prompts to fix the DB setup. Maybe I've got better at prompting and the interview process, but it honestly impressed me.
+
+The only initial bug was 2 save buttons on the settings page. The API call worked flawlessly once it had the secret and token, it built a table and even calculated details about the API results that I expected to be in a phase 2 prompt. I would say it took the equivalent of 5 gpt phases and completed them in 1 after about 20 min. There's still more to do but I was truly impressed. Enough that I texted my girlfriend who was far more 'that's nice', lol.",analysis
+Still not good at reasoning. A dangerous flag existed and it just turned it on. I did use medium thinking but that was a one line change. If you give it detailed prompt then it does apply more reasoning and correctly fix this but then it proves that the agent isn't autonomous or agentic.,analysis
+"it's a bit less verbose than opus 4.8. Opus was overly verbose a lot of the time. But overall it does a similar job on a very similar level. ALthough I haven't cranked it more than High thinking, on Extra I noticed some weirdness last night, so moved it down to High and it's pretty much the same as Opus 4.8",analysis
+"
+its better by a lot for the type of tasks its designed for. if you're on a 50-200k line of codebase that is doing crud operations, we passed the point that model intelligence really mattered and harness+building verifiers mattered.
+
+i work on a 6m line codebase in a language thats not in the top 10 most popular languages and fable preforms much better on tasks than opus/5.5 when i give it a task that is clear but doesn't have tooling around how to get it done.",analysis
+"We had a bug in prod system recently ( a big system). PR had a business logic flaw. It was a big pr, 10k lines code of a migration. Post bug discovery and fix, we checked if any model can catch it. So we did an experiment (pre fable). None of the model caught that bug. None. It was single line issue which even missed human error. We gave it to Fable. It caught that. Same prompt, same context.",analysis
+"Yeah, it’s better. More thorough, notices and deals with things Opus would just walk past. Fable will steadfastly hold on to basic software construction principles that I want to stick to that I was just constantly going back over and over again with Opus. ",analysis
+"
+It's good. Better than 4.8 opus. But it's not ""omg hide it from the public"" better as expected.",hot_take
+"Well, I have this question that I ask all new models, and Fable was able to give it an answer that was actually novel. But it also ate 12% of my 5-hour token budget on 5x max tier, so there is that.
+
+I also pointed it at a problem that Opus had issues with and it solved it in one go, and used 6% of my 5-hour budget window.
+
+And then I pointed it at a project I have been building with Opus the past few days. It took 50% of my 5-hour budget to one-shot a solution, and it actually wrote UI tests and ran them in its environment to confirm the solution before presenting me the results. And the end result was exactly what it was supposed to be.
+
+So yeah, it's a thirsty model, does it deliver.",analysis
+It’s better but i won’t say dramatically so. At least,hot_take
